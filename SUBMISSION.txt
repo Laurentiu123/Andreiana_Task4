@@ -1,0 +1,11 @@
+TASK 4 - Car Price Prediction
+
+Recommended public repository name:
+car-price-prediction
+
+Before submission:
+1. Create a public GitHub repository.
+2. Upload the entire project folder.
+3. Verify that README.md renders correctly.
+4. Run the project from a fresh environment if possible.
+5. Submit the public GitHub repository URL to the instructor.
